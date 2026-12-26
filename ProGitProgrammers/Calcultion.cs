@@ -6,5 +6,9 @@ namespace ProGitProgrammers
         {
             return a + b;
         }
+        public int Subtract(int left, int right)
+        {
+            return left - right;
+        }
     }
 }
