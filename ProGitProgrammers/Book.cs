@@ -9,5 +9,6 @@ namespace ProGitProgrammers
         public string Title { get; set; }
         public List<string> Author { get; set; }
         public DateTime PublicationDate { get; set; }
+        public string ISBN { get; set; }
     }
 }
